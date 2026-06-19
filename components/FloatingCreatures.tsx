@@ -265,12 +265,15 @@ function Wanderer({ cfg, idx, total }:{cfg:WanderCfg; idx:number; total:number})
     // Only react to WIDTH changes. On mobile, scrolling shows/hides the URL bar
     // which fires resize with a new height — rebuilding the keyframes would
     // restart every fish at its start position (pinned to the left edge).
+    // fall back to sane defaults if the browser reports 0 during a reload race,
+    // otherwise every fish would land at x=0 and freeze on the left edge.
+    const read=():[number,number]=>[window.innerWidth||1440, window.innerHeight||900];
     let prevW = window.innerWidth;
-    setWh([window.innerWidth,window.innerHeight]);
+    setWh(read());
     const onResize=()=>{
       if(window.innerWidth!==prevW){
         prevW=window.innerWidth;
-        setWh([window.innerWidth,window.innerHeight]);
+        setWh(read());
       }
     };
     window.addEventListener("resize",onResize);
@@ -282,12 +285,13 @@ function Wanderer({ cfg, idx, total }:{cfg:WanderCfg; idx:number; total:number})
   const ys=cfg.path.map(([,y])=>y*H);
   // Negative delay so each fish starts already partway through its loop, spread
   // evenly across all fish — they're distributed across the screen from frame
-  // one and never bunch at the left edge.
-  const startOffset = cfg.delay + (idx/total)*cfg.duration;
+  // one and never bunch at the left edge. Bounded to one loop so framer always
+  // plays the repeating keyframe animation (no freeze).
+  const startOffset = (cfg.delay + (idx/total)*cfg.duration) % cfg.duration;
   return (
     <motion.div className="fixed pointer-events-none"
       style={{top:0,left:0,zIndex:2,opacity:cfg.opacity??0.72}}
-      initial={false}
+      initial={{x:xs[0],y:ys[0]}}
       animate={{x:xs,y:ys}}
       transition={{duration:cfg.duration,delay:-startOffset,ease:"linear",
         repeat:Infinity,repeatType:"loop",
