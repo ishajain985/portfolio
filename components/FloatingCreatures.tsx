@@ -257,8 +257,10 @@ interface WanderCfg {
   opacity?: number; flipX?: boolean;
 }
 
-function Wanderer({ cfg }:{cfg:WanderCfg}) {
-  const [wh,setWh] = useState<[number,number]>([1440,900]);
+function Wanderer({ cfg, idx, total }:{cfg:WanderCfg; idx:number; total:number}) {
+  // null until we know the real viewport — so we never render at a default
+  // width and then jump (which would restart every fish at its start edge).
+  const [wh,setWh] = useState<[number,number]|null>(null);
   useEffect(()=>{
     // Only react to WIDTH changes. On mobile, scrolling shows/hides the URL bar
     // which fires resize with a new height — rebuilding the keyframes would
@@ -274,15 +276,20 @@ function Wanderer({ cfg }:{cfg:WanderCfg}) {
     window.addEventListener("resize",onResize);
     return ()=>window.removeEventListener("resize",onResize);
   },[]);
+  if(!wh) return null;
   const [W,H]=wh;
   const xs=cfg.path.map(([x])=>x*W);
   const ys=cfg.path.map(([,y])=>y*H);
+  // Negative delay so each fish starts already partway through its loop, spread
+  // evenly across all fish — they're distributed across the screen from frame
+  // one and never bunch at the left edge.
+  const startOffset = cfg.delay + (idx/total)*cfg.duration;
   return (
     <motion.div className="fixed pointer-events-none"
       style={{top:0,left:0,zIndex:2,opacity:cfg.opacity??0.72}}
-      initial={{x:xs[0],y:ys[0]}}
+      initial={false}
       animate={{x:xs,y:ys}}
-      transition={{duration:cfg.duration,delay:cfg.delay,ease:"linear",
+      transition={{duration:cfg.duration,delay:-startOffset,ease:"linear",
         repeat:Infinity,repeatType:"loop",
         times:cfg.path.map((_,i)=>i/(cfg.path.length-1))}}
     >
@@ -367,7 +374,7 @@ export default function FloatingCreatures() {
 
       <Bubbles/>
 
-      {CONFIGS.map(cfg=><Wanderer key={cfg.id} cfg={cfg}/>)}
+      {CONFIGS.map((cfg,i)=><Wanderer key={cfg.id} cfg={cfg} idx={i} total={CONFIGS.length}/>)}
     </>
   );
 }

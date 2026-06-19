@@ -29,21 +29,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Poetry interlude ── */}
-      <section className="relative z-10 max-w-md mx-auto px-6 py-16 text-center">
-        <p style={{
-          fontFamily:"var(--font-caveat), cursive",
-          fontSize:"1.3rem",
-          color:"#EAF2FF",
-          opacity:0.5,
-          lineHeight:1.7,
-          fontStyle:"italic",
-        }}>
-          "What are you scared about?<br/>
-          Look, your cells are creating music."
-        </p>
-      </section>
-
       {/* ── Contact ── */}
       <section id="contact" className="relative z-10 max-w-md mx-auto px-6 py-24 text-center">
         <h2 style={{
