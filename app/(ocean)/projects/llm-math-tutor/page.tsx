@@ -31,7 +31,7 @@ function Para({ children }: { children: React.ReactNode }) {
       fontFamily: "var(--font-cormorant), Georgia, serif",
       fontSize: "clamp(1.1rem, 2vw, 1.35rem)",
       fontWeight: 300, color: T, lineHeight: 1.8,
-      maxWidth: 720, marginBottom: "2.6rem",
+      marginBottom: "2.6rem",
     }}>
       {children}
     </p>
@@ -56,7 +56,7 @@ export default function LLMMathTutorPage() {
           </span>
         </div>
 
-        <div className="max-w-5xl mx-auto px-6" style={{ paddingTop: "120px", paddingBottom: "80px" }}>
+        <div className="max-w-6xl mx-auto px-6" style={{ paddingTop: "120px", paddingBottom: "80px" }}>
 
           {/* header */}
           <p style={{ fontFamily: "var(--font-inter)", fontSize: "0.68rem", color: T, opacity: 0.35, letterSpacing: "0.18em", textTransform: "uppercase", marginBottom: "0.8rem" }}>
@@ -160,7 +160,7 @@ export default function LLMMathTutorPage() {
         </div>
 
         {/* footer */}
-        <div className="max-w-5xl mx-auto px-6 pb-12" style={{ borderTop: "1px solid rgba(234,242,255,0.08)", paddingTop: "2rem" }}>
+        <div className="max-w-6xl mx-auto px-6 pb-12" style={{ borderTop: "1px solid rgba(234,242,255,0.08)", paddingTop: "2rem" }}>
           <Link href="/work" style={{ fontFamily: "var(--font-inter)", fontSize: "0.8rem", color: T, opacity: 0.4, textDecoration: "none" }}>
             ← back to work
           </Link>
