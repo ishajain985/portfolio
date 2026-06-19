@@ -24,6 +24,10 @@
 .DS_Store
 *.pem
 
+# heavy source media (web-optimized .mp4/.jpg versions are committed instead)
+*.mov
+*.heic
+
 # debug
 npm-debug.log*
 yarn-debug.log*

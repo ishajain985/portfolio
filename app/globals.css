@@ -1,26 +1,214 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-family-serif: var(--font-cormorant), Georgia, serif;
+  --font-family-handwritten: var(--font-caveat), cursive;
+  --font-family-sans: var(--font-inter), system-ui, sans-serif;
+
+  --color-cream: #FDF8F0;
+  --color-ink: #2C2416;
+  --color-rose: #E8A5A5;
+  --color-sage: #7A9E7E;
+  --color-amber: #D4956A;
+  --color-teal: #7BBFBC;
+  --color-lavender: #B8A5D4;
+  --color-midnight: #1A1B3A;
+  --color-gold: #C9A84C;
+  --color-blush: #F5E6E0;
+  --color-mist: #E8F0EC;
+  --color-parchment: #F0E8D8;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #EAF2FF;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
 }
+
+/* ── Keyframes ── */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.8); }
+  50% { opacity: 0.9; transform: scale(1.2); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-14px) rotate(2.5deg); }
+  66% { transform: translateY(-6px) rotate(-1.5deg); }
+}
+
+@keyframes drift {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  25%  { transform: translate(10px, -18px) rotate(4deg); }
+  50%  { transform: translate(-6px, -30px) rotate(-2deg); }
+  75%  { transform: translate(14px, -12px) rotate(5deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.5; }
+  50%       { opacity: 1; }
+}
+
+/* ── Utility animations ── */
+.animate-float  { animation: float  7s ease-in-out infinite; }
+.animate-drift  { animation: drift 14s ease-in-out infinite; }
+.animate-twinkle { animation: twinkle 3.5s ease-in-out infinite; }
+.animate-fade-up { animation: fadeSlideUp 0.9s ease-out forwards; }
+.animate-scale-in { animation: scaleIn 0.5s ease-out forwards; }
+
+/* ── Watercolor blob backgrounds ── */
+.blob-rose   { background: radial-gradient(ellipse at center, #F5D5D580 0%, transparent 70%); }
+.blob-sage   { background: radial-gradient(ellipse at center, #D0E8D480 0%, transparent 70%); }
+.blob-amber  { background: radial-gradient(ellipse at center, #F0DCC880 0%, transparent 70%); }
+.blob-lavender { background: radial-gradient(ellipse at center, #DDD0F080 0%, transparent 70%); }
+
+/* ── Project card hover ── */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(44, 36, 22, 0.1);
+}
+
+/* ── Modal ── */
+.modal-backdrop {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* ── Prose styles for writeup pages ── */
+.writeup-prose p {
+  line-height: 1.85;
+  margin-bottom: 1.5rem;
+  font-size: 1.075rem;
+}
+.writeup-prose h2 {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+  margin-top: 3rem;
+}
+.writeup-prose h3 {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  font-style: italic;
+  margin-bottom: 0.75rem;
+  margin-top: 2rem;
+}
+
+/* ── Ocean background ── */
+body {
+  background: #0C2D6B !important;
+  background-attachment: fixed !important;
+}
+
+/* ── Bubble bob (after settling) ── */
+@keyframes gentleBob {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scaleX(1) scaleY(1); }
+  30%       { transform: translateY(-14px) rotate(0.8deg) scaleX(0.98) scaleY(1.02); }
+  60%       { transform: translateY(-6px)  rotate(-0.5deg) scaleX(1.01) scaleY(0.99); }
+}
+
+/* ── Bubble wobble (while rising) ── */
+@keyframes bubbleWobble {
+  0%, 100% { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
+  20%       { border-radius: 54% 46% 48% 52% / 46% 54% 52% 48%; }
+  40%       { border-radius: 46% 54% 52% 48% / 54% 46% 48% 52%; }
+  60%       { border-radius: 52% 48% 46% 54% / 48% 52% 54% 46%; }
+  80%       { border-radius: 48% 52% 54% 46% / 52% 48% 46% 54%; }
+}
+
+/* ── Wave scroll ── */
+@keyframes waveScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ── Bubble rise ── */
+@keyframes bubbleRise {
+  0%   { transform: translateY(0) scale(1); opacity: 0.6; }
+  100% { transform: translateY(-100vh) scale(1.2); opacity: 0; }
+}
+
+/* photo bubbles that float up from the bottom and leave the top */
+@keyframes photoRise {
+  0%   { transform: translateY(18vh) rotate(-5deg); opacity: 0; }
+  10%  { opacity: 1; }
+  88%  { opacity: 1; }
+  100% { transform: translateY(-118vh) rotate(5deg); opacity: 0; }
+}
+
+/* photo bubbles that float across the screen, left to right, like the fish */
+@keyframes photoCross {
+  0%   { transform: translateX(-25vw) translateY(0) rotate(-3deg); opacity: 0; }
+  8%   { opacity: 1; }
+  92%  { opacity: 1; }
+  100% { transform: translateX(125vw) translateY(-14px) rotate(3deg); opacity: 0; }
+}
+
+/* ── CTA button ── */
+.hero-cta {
+  display: inline-block;
+  padding: 0.65rem 2.2rem;
+  border-radius: 100px;
+  background: #EAF2FF;
+  color: #0C2D6B;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  font-weight: 500;
+}
+.hero-cta:hover { opacity: 0.82; }
+
+/* ── ME210 project link ── */
+.me210-link {
+  display: inline-block;
+  padding: 0.6rem 1.6rem;
+  border-radius: 100px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(234,242,255,0.25);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #EAF2FF;
+  text-decoration: none;
+  letter-spacing: 0.06em;
+  transition: opacity 0.2s;
+}
+.me210-link:hover { opacity: 0.7; }
+
+/* ── Selection ── */
+::selection {
+  background: rgba(100,180,255,0.35);
+  color: #EAF2FF;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0C2D6B; }
+::-webkit-scrollbar-thumb { background: rgba(100,180,255,0.35); border-radius: 3px; }

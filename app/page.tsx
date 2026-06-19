@@ -1,65 +1,89 @@
-import Image from "next/image";
+import Nav from "@/components/Nav";
+import StarField from "@/components/StarField";
+import FloatingCreatures from "@/components/FloatingCreatures";
+import FloatingPhotos from "@/components/FloatingPhotos";
+import HeroBubbles from "@/components/HeroBubbles";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <StarField count={80} />
+      <FloatingCreatures />
+      <FloatingPhotos mode="cross" zIndex={1} opacity={0.82} />
+      <Nav />
+
+      {/* ── Hero — floating bubble intro ── */}
+      <section
+        className="relative z-10 min-h-screen flex flex-col items-center justify-center px-6"
+        style={{ paddingTop: "80px", paddingBottom: "60px" }}
+      >
+        {/* subtle glow */}
+        <div className="absolute inset-0 pointer-events-none" style={{
+          background: "radial-gradient(ellipse 50% 40% at 50% 50%, rgba(100,180,255,0.07) 0%, transparent 70%)",
+        }}/>
+        <HeroBubbles />
+
+        {/* scroll thread */}
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float" style={{ opacity:0.2 }}>
+          <div style={{ width:"1px", height:"52px", background:"linear-gradient(to bottom, transparent, #EAF2FF)" }}/>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* ── Poetry interlude ── */}
+      <section className="relative z-10 max-w-md mx-auto px-6 py-16 text-center">
+        <p style={{
+          fontFamily:"var(--font-caveat), cursive",
+          fontSize:"1.3rem",
+          color:"#EAF2FF",
+          opacity:0.5,
+          lineHeight:1.7,
+          fontStyle:"italic",
+        }}>
+          "What are you scared about?<br/>
+          Look, your cells are creating music."
+        </p>
+      </section>
+
+      {/* ── Contact ── */}
+      <section id="contact" className="relative z-10 max-w-md mx-auto px-6 py-24 text-center">
+        <h2 style={{
+          fontFamily:"var(--font-caveat), cursive",
+          fontSize:"clamp(2.2rem,5vw,3.2rem)",
+          fontWeight:400, color:"#EAF2FF", marginBottom:"1.8rem",
+        }}>
+          Reach out!
+        </h2>
+        <div style={{ display:"flex", flexWrap:"wrap", gap:"0.75rem", justifyContent:"center" }}>
+          {[
+            { label:"ishajain@stanford.edu", href:"mailto:ishajain@stanford.edu" },
+            { label:"LinkedIn", href:"https://www.linkedin.com/in/ishajainn/" },
+            { label:"GitHub",   href:"https://github.com/ishajain985" },
+          ].map(({ label, href }) => (
+            <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined}
+              rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+              style={{
+                display:"inline-block", padding:"0.6rem 1.6rem",
+                borderRadius:"100px", border:"1.5px solid rgba(234,242,255,0.28)",
+                color:"#EAF2FF", fontFamily:"var(--font-inter)",
+                fontSize:"0.8rem", letterSpacing:"0.05em", textDecoration:"none",
+              }}>
+              {label}
+            </a>
+          ))}
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* ── Footer ── */}
+      <footer className="relative z-10 text-center py-8"
+        style={{ borderTop:"1px solid rgba(234,242,255,0.08)" }}>
+        <p style={{
+          fontFamily:"var(--font-inter)", fontSize:"0.7rem",
+          color:"#EAF2FF", opacity:0.25,
+          letterSpacing:"0.12em", textTransform:"uppercase",
+        }}>
+          Isha Jain · made with curiosity
+        </p>
+      </footer>
+    </>
   );
 }
