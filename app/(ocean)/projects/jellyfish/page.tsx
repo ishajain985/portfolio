@@ -27,7 +27,7 @@ export default function JellyfishPage() {
         </span>
       </div>
 
-      <div className="max-w-3xl mx-auto px-6" style={{ paddingTop: "120px", paddingBottom: "80px" }}>
+      <div className="max-w-5xl mx-auto px-6" style={{ paddingTop: "120px", paddingBottom: "80px" }}>
 
         {/* header */}
         <p style={{ fontFamily: "var(--font-inter)", fontSize: "0.68rem", color: T, opacity: 0.35, letterSpacing: "0.18em", textTransform: "uppercase", marginBottom: "0.8rem" }}>
@@ -65,7 +65,7 @@ export default function JellyfishPage() {
           fontFamily: "var(--font-cormorant), Georgia, serif",
           fontSize: "clamp(1.1rem, 2vw, 1.35rem)",
           fontWeight: 300, color: T, lineHeight: 1.8,
-          maxWidth: 580, marginBottom: "3rem",
+          maxWidth: 720, marginBottom: "3rem",
         }}>
           Inspired by my favourite animal, the <em>turritopsis dohrnii</em> (the immortal jellyfish),
           I created an exhibition of 7 soft robotic jellyfish. They are silicone based, using Ecoflex-30
@@ -92,7 +92,7 @@ export default function JellyfishPage() {
           fontFamily: "var(--font-cormorant), Georgia, serif",
           fontSize: "clamp(1.1rem, 2vw, 1.35rem)",
           fontWeight: 300, color: T, lineHeight: 1.8,
-          maxWidth: 580, marginBottom: "3rem",
+          maxWidth: 720, marginBottom: "3rem",
         }}>
           I designed and 3D printed my own moulds, learning about wall thickness, air chamber shapes,
           and how form affects function. I fabricated everything myself using a vacuum chamber and oven
@@ -125,7 +125,7 @@ export default function JellyfishPage() {
           fontFamily: "var(--font-cormorant), Georgia, serif",
           fontSize: "clamp(1.1rem, 2vw, 1.35rem)",
           fontWeight: 300, color: T, lineHeight: 1.8,
-          maxWidth: 580, marginBottom: "3rem",
+          maxWidth: 720, marginBottom: "3rem",
         }}>
           Through each iteration I made changes: using fabric for the bottom layer, printing separate
           moulds for the bottom layer, and adding a tubing adapter directly into the CAD. The final
@@ -149,7 +149,7 @@ export default function JellyfishPage() {
       </div>
 
       {/* footer */}
-      <div className="max-w-3xl mx-auto px-6 pb-12"
+      <div className="max-w-5xl mx-auto px-6 pb-12"
         style={{ borderTop: "1px solid rgba(234,242,255,0.08)", paddingTop: "2rem" }}>
         <Link href="/work" style={{ fontFamily: "var(--font-inter)", fontSize: "0.8rem", color: T, opacity: 0.4, textDecoration: "none" }}>
           ← back to work
