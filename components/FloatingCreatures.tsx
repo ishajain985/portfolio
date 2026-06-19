@@ -260,9 +260,19 @@ interface WanderCfg {
 function Wanderer({ cfg }:{cfg:WanderCfg}) {
   const [wh,setWh] = useState<[number,number]>([1440,900]);
   useEffect(()=>{
-    const u=()=>setWh([window.innerWidth,window.innerHeight]);
-    u(); window.addEventListener("resize",u);
-    return ()=>window.removeEventListener("resize",u);
+    // Only react to WIDTH changes. On mobile, scrolling shows/hides the URL bar
+    // which fires resize with a new height — rebuilding the keyframes would
+    // restart every fish at its start position (pinned to the left edge).
+    let prevW = window.innerWidth;
+    setWh([window.innerWidth,window.innerHeight]);
+    const onResize=()=>{
+      if(window.innerWidth!==prevW){
+        prevW=window.innerWidth;
+        setWh([window.innerWidth,window.innerHeight]);
+      }
+    };
+    window.addEventListener("resize",onResize);
+    return ()=>window.removeEventListener("resize",onResize);
   },[]);
   const [W,H]=wh;
   const xs=cfg.path.map(([x])=>x*W);

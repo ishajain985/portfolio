@@ -33,6 +33,12 @@ body {
   overflow-x: hidden;
 }
 
+/* On phones the centred text fills the width, so the margin photo streams
+   (about page) have nowhere to go — hide them rather than crowd the content. */
+@media (max-width: 640px) {
+  .rise-photos { display: none; }
+}
+
 /* ── Keyframes ── */
 @keyframes twinkle {
   0%, 100% { opacity: 0.15; transform: scale(0.8); }

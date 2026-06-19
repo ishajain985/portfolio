@@ -44,7 +44,7 @@ export default function FloatingPhotos({
   opacity = 0.9,
 }: { mode?: "cross" | "rise"; zIndex?: number; opacity?: number }) {
   return (
-    <div className="fixed inset-0 pointer-events-none overflow-hidden" style={{ zIndex }} aria-hidden>
+    <div className={`fixed inset-0 pointer-events-none overflow-hidden ${mode === "rise" ? "rise-photos" : "cross-photos"}`} style={{ zIndex }} aria-hidden>
       {IMAGES.map((src, i) => {
         const color = COLORS[i % COLORS.length];
 
