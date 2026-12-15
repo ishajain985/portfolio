@@ -3,7 +3,7 @@ import ProjectSkills from "@/components/ProjectSkills";
 
 export const metadata = {
   title: "SENSA — Isha Jain",
-  description: "Designing and launching Impact Labs, a hands-on social entrepreneurship bootcamp, with Stanford's SENSA.",
+  description: "Co-leading Stanford's social entrepreneurship club SENSA, and designing and launching its Impact Labs bootcamp.",
 };
 
 const T = "#EAF2FF";
@@ -52,6 +52,16 @@ function GridFig({ src, alt }: { src: string; alt: string }) {
   );
 }
 
+const HIGHLIGHTS = [
+  { t: "Impact Night", d: "Our annual flagship event, co-hosted with the Center for Social Innovation at Stanford GSB. Five student social entrepreneurs pitched their ventures, then the room opened up for impact speed dating: tables for areas like education, healthcare and climate where people could find collaborators." },
+  { t: "Jacqueline Novogratz", d: "A fireside chat with the founder of Acumen, one of the pioneers of impact investing." },
+  { t: "Recruiting and community", d: "Recruitment for every team, a leadership retreat, team dinners, and all-SENSA socials at Treehouse with s'mores." },
+  { t: "Future of Work Hackathon", d: "A hackathon for SF Tech Week where students built around the future of work, across two impact areas." },
+  { t: "Partnerships", d: "Four ongoing collaborations with external organizations, from consulting projects to co-hosted events." },
+  { t: "Impact Labs, year two", d: "A new cohort of five teams took real campus problems from idea to prototype in five weeks, ending in Demo Day." },
+  { t: "Problemathon pop-up", d: "A pop-up event from our new Storytelling and Incubator teams to get people thinking about the problems around them." },
+];
+
 export default function SensaPage() {
   return (
     <>
@@ -93,16 +103,43 @@ export default function SensaPage() {
             </h1>
           </div>
           <p style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "1.3rem", color: T, opacity: 0.6, marginBottom: "2.5rem" }}>
-            a student entrepreneurship club I help lead
+            co-president of Stanford&rsquo;s social entrepreneurship club
           </p>
 
           <ProjectSkills id="sensa" />
 
+          {/* presidency */}
+          <Para>
+            The Stanford Social Entrepreneurial Students&rsquo; Association (SENSA) is Stanford&rsquo;s
+            social entrepreneurship club. After a year building Impact Labs, I became Co-President with
+            Toby for 2026&ndash;2027. Our goal was to redesign SENSA so it felt less like a club and more
+            like a community: more creative, more grassroots, and closer to our values. We spent the summer
+            interviewing and building a new leadership team, writing a manifesto, and rebranding, and we
+            launched three new teams alongside our VIP Speaker Series, Impact Consulting and Impact Labs:
+            an <em>Incubator</em> for early-stage projects, <em>Storytelling</em> to communicate social
+            issues creatively, and <em>Grassroots</em> to help people organize around what they care about.
+          </Para>
+
+          <p style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "1rem", color: T, opacity: 0.45, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.2rem" }}>
+            fall 2026
+          </p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "1rem", marginBottom: "3.5rem" }}>
+            {HIGHLIGHTS.map((h) => (
+              <div key={h.t} style={{ borderRadius: 16, border: "1px solid rgba(234,242,255,0.16)", background: "rgba(255,255,255,0.06)", padding: "1.3rem 1.3rem" }}>
+                <h2 style={{ fontFamily: "var(--font-cormorant), Georgia, serif", fontSize: "1.55rem", fontWeight: 400, color: T, lineHeight: 1.15, margin: "0 0 0.6rem" }}>{h.t}</h2>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "0.88rem", fontWeight: 300, color: T, opacity: 0.8, lineHeight: 1.65, margin: 0 }}>{h.d}</p>
+              </div>
+            ))}
+          </div>
+
+          <h2 style={{ clear: "both", fontFamily: "var(--font-cormorant), Georgia, serif", fontSize: "clamp(2rem, 4vw, 2.8rem)", fontWeight: 300, color: T, margin: "0 0 1.5rem" }}>
+            Where it started: Impact Labs
+          </h2>
+
           {/* intro */}
           <FloatFig src="/sensa/impact-labs-logo.jpg" alt="Impact Labs logo" caption="Impact Labs, the initiative we built" side="right" white />
           <Para>
-            As part of the Stanford Social Entrepreneurial Students&rsquo; Association (SENSA), Stanford&rsquo;s
-            social entrepreneurship club, Toby and I designed and launched a new initiative from scratch
+            In 2025, Toby and I designed and launched a new SENSA initiative from scratch
             called <em>Impact Labs</em>. We wanted to create a hands-on bootcamp where freshmen could learn
             social entrepreneurship by actually practicing it: going into the world to understand
             problems, talking to real people, building prototypes, and testing ideas that could improve
@@ -175,9 +212,10 @@ export default function SensaPage() {
           <FloatFig src="/sensa/cohort.jpg" alt="The Impact Labs cohort" caption="the Impact Labs cohort" side="right" />
           <Para>
             Building Impact Labs taught me how to create structure without removing creativity, support
-            teams through ambiguity, and turn an idea for a program into a living community. I am now
-            stepping into the role of SENSA President, where I hope to continue growing SENSA as a place
-            for students to build thoughtful, responsible, and impact-driven ventures.
+            teams through ambiguity, and turn an idea for a program into a living community. This year
+            Impact Labs ran again with new leads and a new cohort of five teams, which was the best proof
+            that it can live on without us. As Co-President, I hope to keep growing SENSA as a place for
+            students to build thoughtful, responsible, and impact-driven ventures.
           </Para>
 
         </div>

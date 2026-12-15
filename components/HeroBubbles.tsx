@@ -54,8 +54,9 @@ export default function HeroBubbles() {
           lineHeight: 1.5,
           margin: 0,
         }}>
-          A rising senior at Stanford from Delhi, India studying computer science,
-          mechanical engineering and interdisciplinary arts.
+          A senior at Stanford from Delhi, India studying computer science,
+          mechanical engineering and interdisciplinary arts, starting my
+          coterminal master&rsquo;s in mechanical engineering this January.
         </p>
 
       </motion.div>

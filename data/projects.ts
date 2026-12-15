@@ -83,6 +83,13 @@ export const projects: Project[] = [
     slug: "me210",
   },
   {
+    id: "octojet",       title: "OCTOJET",          category: "hardware", dates: "Sept - Dec 2026", sortDate: 202612, slug: "octojet",
+    tagline: "a soft, octopus-inspired jet thruster driven by one balloon",
+    description: "A compact soft robotic jet thruster for tight underwater spaces, built in ME 303: Soft Composites & Soft Robotics.",
+    tags: ["Soft Robotics", "Bio-inspired", "ME 303"],
+    skills: ["Abaqus FEA", "Ecoflex molding", "Fusion 360", "3D printing", "Hyperelastic modeling", "Fluid mechanics"],
+  },
+  {
     id: "jellyfish-hw",  title: "Soft Robotic Jellyfish", category: "hardware", dates: "May 2026", sortDate: 202605, slug: "jellyfish",
     tagline: "seven pneumatic silicone jellyfish, part robot, part sculpture",
     description: "A soft robot modeled on jellyfish locomotion, exploring bio-inspired underwater mobility.",
@@ -114,10 +121,10 @@ export const projects: Project[] = [
   },
   {
     id: "sensa",         title: "SENSA",            category: "design-impact", dates: "June 2025 - present", sortDate: 209912, slug: "sensa",
-    tagline: "a student entrepreneurship club I help lead",
-    description: "An entrepreneurship club empowering students to build with purpose. Impact Labs Lead (2025-2026), President (2026-2027).",
-    tags: ["Entrepreneurship", "Community"],
-    skills: ["Entrepreneurship", "Leadership", "Community building"],
+    tagline: "co-president of Stanford's social entrepreneurship club",
+    description: "Stanford's social entrepreneurship club. Impact Labs co-founder and lead (2025-2026), Co-President (2026-2027).",
+    tags: ["Entrepreneurship", "Community", "Leadership"],
+    skills: ["Leadership", "Event production", "Program design", "Partnerships", "Community building"],
   },
   {
     id: "nisaba",        title: "Follow in Their Footsteps", category: "design-impact", dates: "June - Sept 2022", sortDate: 202209, slug: "follow-in-their-footsteps",
