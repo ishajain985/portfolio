@@ -33,9 +33,10 @@ body {
   overflow-x: hidden;
 }
 
-/* On phones the centred text fills the width, so the margin photo streams
-   (about page) have nowhere to go — hide them rather than crowd the content. */
-@media (max-width: 640px) {
+/* Below ~1080px the margins beside the centred text are narrower than the
+   bubbles, so the margin photo streams (about page) would run over the
+   writing — hide them rather than crowd the content. */
+@media (max-width: 1080px) {
   .rise-photos { display: none; }
 }
 

@@ -27,7 +27,7 @@ export default function AboutPage() {
       {/* shared nav: about · work · contact */}
       <Nav />
 
-      <div className="max-w-2xl mx-auto px-6 relative z-10" style={{ paddingTop: "120px", paddingBottom: "80px" }}>
+      <div className="mx-auto px-6 relative z-10" style={{ maxWidth: 600, paddingTop: "120px", paddingBottom: "80px" }}>
 
         {/* heading */}
         <h1 style={{
