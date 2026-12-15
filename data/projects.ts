@@ -39,10 +39,10 @@ export const projects: Project[] = [
   },
   {
     id: "spectral",      title: "Spectral Labs",   category: "software", dates: "June - Sept 2026", sortDate: 202609, slug: "spectral-labs",
-    tagline: "ML Research intern",
-    description: "Using ML to classify coral reef health from underwater soundscapes.",
-    tags: ["ML", "Bioacoustics", "Ocean"],
-    skills: ["Machine learning", "Bioacoustics"],
+    tagline: "ML research intern, AI for mechanical design",
+    description: "ML research and engineering at a startup building AI for mechanical engineering design.",
+    tags: ["ML", "CAD", "3D"],
+    skills: ["Python", "PyTorch", "3D deep learning", "Point clouds", "CAD geometry", "Kinematics", "SolidWorks"],
   },
   {
     id: "lithography",   title: "Self-Supervised Learning for Lithography", category: "software", dates: "March - June 2026", sortDate: 202606, slug: "lithography",
