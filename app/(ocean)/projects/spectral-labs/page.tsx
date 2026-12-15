@@ -26,17 +26,17 @@ const THREADS = [
   {
     n: "01",
     title: "Engineering drawings",
-    body: "I worked on a pipeline that turns 3D CAD models into 2D engineering drawings. My part was making the output look like something an engineer would draw: choosing the right views, getting rid of duplicates, and making sure features like holes, hole patterns and countersinks get dimensioned on purpose rather than at random.",
+    body: "Synthetic data generation from 3D CAD models, with view selection and automated dimensioning.",
   },
   {
     n: "02",
     title: "3D representation learning",
-    body: "For my own research project, I studied what pretrained 3D point cloud encoders actually understand about mechanical parts. I converted CAD models into point clouds, then used probes to test whether properties like volume, surface normals and surface type could be read out of the embeddings.",
+    body: "Research on how ML models represent mechanical geometry, using probing and embedding analysis.",
   },
   {
     n: "03",
     title: "Assembly validation",
-    body: "I built tools to check whether CAD assemblies make physical sense. That meant turning the mates between parts into a system of constraints and using linear algebra to work out how each part is free to move, then catching parts that are floating or can escape.",
+    body: "Validation tooling for CAD assemblies, built on kinematics and constraint analysis.",
   },
 ];
 
