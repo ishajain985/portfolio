@@ -151,8 +151,7 @@ export default function OctojetPage() {
           <Para>
             Soft robotic swimmers usually rely on fins or fingers, which snag in tight gaps and need complex
             control. Octopuses and squid move differently: they fill their mantle with water and squeeze it
-            out as a jet. With Bernard Etcheverry, Felicie Hoffmann and Michelle Chen, I built
-            OCTOJET, a compact soft thruster that copies that motion with a single input. One syringe
+            out as a jet. In a team of four, we built OCTOJET, a compact soft thruster that copies that motion with a single input. One syringe
             inflates one balloon, and a passive valve does the rest. The long-term idea is a small swimmer
             with a micro-camera that can slip into coral reefs and inspect them without damaging them.
           </Para>
@@ -228,8 +227,8 @@ export default function OctojetPage() {
           </Para>
 
           <Photo src="/octojet/team-poster.jpg" maxWidth={900}
-            alt="Michelle, Bernard, Felicie and Isha standing beside the OCTOJET poster and test tank at the ME 303 showcase"
-            caption="Michelle, Bernard, Felicie and me with our poster and test tank at the ME 303 showcase" />
+            alt="The OCTOJET team standing beside the poster and test tank at the ME 303 showcase"
+            caption="our team with the poster and test tank at the ME 303 showcase" />
 
         </div>
 
