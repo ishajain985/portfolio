@@ -44,7 +44,6 @@ const LESSONS = [
   "A lot of machine learning is data and interpretability work: figuring out what a model's latent space means, and whether the data you feed it is right.",
   "My mechanical engineering intuition turned out to be useful in ML. Thinking about degrees of freedom and how parts fit together made me better at the software.",
   "Testing the tools you build matters as much as building them, the same way you would test a bridge before trusting it.",
-  "I helped start a research paper reading group with the other interns, which ended up being one of my favourite parts of the summer.",
 ];
 
 export default function SpectralLabsPage() {
