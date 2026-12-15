@@ -226,6 +226,23 @@ export default function OctojetPage() {
             our ~4 mN estimate.
           </Para>
 
+          {/* poster */}
+          <Label>the poster</Label>
+          <figure style={{ margin: "0 0 3.5rem" }}>
+            <a href="/octojet/poster.pdf" target="_blank" rel="noopener noreferrer" style={{ display: "block", borderRadius: 16, overflow: "hidden", border: "1px solid rgba(234,242,255,0.14)", background: "#fff" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/octojet/poster.jpg" alt="The OCTOJET ME 303 poster: background, design process, Abaqus simulation, fabrication, actuation cycle and next steps" style={{ width: "100%", display: "block" }} />
+            </a>
+            <figcaption style={{ display: "flex", flexWrap: "wrap", gap: "0.8rem", alignItems: "center", justifyContent: "space-between", marginTop: "0.8rem" }}>
+              <span style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "0.95rem", color: T, opacity: 0.5 }}>
+                our final poster for the ME 303 showcase (tap to open full size)
+              </span>
+              <a href="/octojet/poster.pdf" target="_blank" rel="noopener noreferrer" className="hero-cta" style={{ fontSize: "0.72rem" }}>
+                open poster (PDF)
+              </a>
+            </figcaption>
+          </figure>
+
           <Photo src="/octojet/team-poster.jpg" maxWidth={900}
             alt="The OCTOJET team standing beside the poster and test tank at the ME 303 showcase"
             caption="our team with the poster and test tank at the ME 303 showcase" />
