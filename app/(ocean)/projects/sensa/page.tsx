@@ -132,6 +132,30 @@ export default function SensaPage() {
             ))}
           </div>
 
+          {/* fall photos */}
+          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.8rem", marginBottom: "0.8rem", maxWidth: 760 }}>
+            <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid rgba(234,242,255,0.14)" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/sensa/impact-night-stage.jpg" alt="An a cappella group performing in front of the Impact Night screen at Stanford GSB" style={{ width: "100%", aspectRatio: "3/4", objectFit: "cover", display: "block" }} />
+            </div>
+            <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid rgba(234,242,255,0.14)" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/sensa/impact-night-table.jpg" alt="A table of SENSA 101 brochures, bingo cards and gold decorations for Impact Night" style={{ width: "100%", aspectRatio: "3/4", objectFit: "cover", display: "block" }} />
+            </div>
+          </div>
+          <p style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "0.88rem", color: T, opacity: 0.5, marginBottom: "2rem" }}>
+            Impact Night at the GSB: a cappella to open the night, and SENSA 101 guides and bingo cards to help people meet
+          </p>
+          <figure style={{ margin: "0 0 3.5rem", maxWidth: 760 }}>
+            <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid rgba(234,242,255,0.14)" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/sensa/retreat-film.jpg" alt="Six members of SENSA leadership smiling outdoors among trees, shot on film" style={{ width: "100%", display: "block" }} />
+            </div>
+            <figcaption style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "0.88rem", color: T, opacity: 0.5, marginTop: "0.5rem" }}>
+              the leadership retreat, shot on film
+            </figcaption>
+          </figure>
+
           <h2 style={{ clear: "both", fontFamily: "var(--font-cormorant), Georgia, serif", fontSize: "clamp(2rem, 4vw, 2.8rem)", fontWeight: 300, color: T, margin: "0 0 1.5rem" }}>
             Where it started: Impact Labs
           </h2>
