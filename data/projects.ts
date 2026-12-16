@@ -90,6 +90,13 @@ export const projects: Project[] = [
     skills: ["Abaqus FEA", "Ecoflex molding", "Fusion 360", "3D printing", "Hyperelastic modeling", "Fluid mechanics"],
   },
   {
+    id: "lcrt",          title: "Lunar Crater Radio Telescope", category: "hardware", dates: "Jan - March 2026", sortDate: 202603, slug: "lunar-telescope",
+    tagline: "reflector mesh prototypes for NASA JPL",
+    description: "Designing, building, and testing reflector mesh prototypes for NASA JPL's Lunar Crater Radio Telescope in Stanford's Morphing Space Structures Lab.",
+    tags: ["Space", "Structures", "Research"],
+    skills: ["Deployable structures", "Prototyping", "Fusion 360", "3D printing", "Testing"],
+  },
+  {
     id: "jellyfish-hw",  title: "Soft Robotic Jellyfish", category: "hardware", dates: "May 2026", sortDate: 202605, slug: "jellyfish",
     tagline: "seven pneumatic silicone jellyfish, part robot, part sculpture",
     description: "A soft robot modeled on jellyfish locomotion, exploring bio-inspired underwater mobility.",
