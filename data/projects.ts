@@ -91,10 +91,10 @@ export const projects: Project[] = [
   },
   {
     id: "lcrt",          title: "Lunar Crater Radio Telescope", category: "hardware", dates: "Jan - March 2026", sortDate: 202603, slug: "lunar-telescope",
-    tagline: "reflector mesh prototypes for NASA JPL",
-    description: "Designing, building, and testing reflector mesh prototypes for NASA JPL's Lunar Crater Radio Telescope in Stanford's Morphing Space Structures Lab.",
+    tagline: "helping prototype reflector mesh for NASA JPL",
+    description: "Part-time undergraduate research in Stanford's Morphing Space Structures Lab, helping prototype reflector mesh for NASA JPL's Lunar Crater Radio Telescope.",
     tags: ["Space", "Structures", "Research"],
-    skills: ["Deployable structures", "Prototyping", "Fusion 360", "3D printing", "Testing"],
+    skills: ["Prototyping", "3D printing", "Testing"],
   },
   {
     id: "jellyfish-hw",  title: "Soft Robotic Jellyfish", category: "hardware", dates: "May 2026", sortDate: 202605, slug: "jellyfish",

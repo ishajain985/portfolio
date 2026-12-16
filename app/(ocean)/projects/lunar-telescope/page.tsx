@@ -68,47 +68,31 @@ export default function LunarTelescopePage() {
             Lunar Crater Radio Telescope
           </h1>
           <p style={{ fontFamily: "var(--font-caveat), cursive", fontSize: "1.3rem", color: T, opacity: 0.6, marginBottom: "2.5rem" }}>
-            reflector mesh prototypes for a telescope on the far side of the Moon
+            a quarter helping prototype reflector mesh for NASA JPL
           </p>
 
           <ProjectSkills id="lcrt" />
 
           <Para>
             The Lunar Crater Radio Telescope is a NASA JPL concept for a radio telescope built inside a crater on the
-            far side of the Moon, where it would be shielded from Earth&rsquo;s radio noise. Instead of a heavy
-            rigid dish, a lightweight wire mesh would be suspended across the crater and pulled into a parabolic
-            shape. As an undergraduate researcher in Stanford&rsquo;s Morphing Space Structures Lab, I designed,
-            built, and tested reflector mesh prototypes for it.
-          </Para>
-
-          <div style={{ marginBottom: "3rem", maxWidth: 1000 }}>
-            <Photo src="/lunar-telescope/testbed.jpg"
-              alt="A large decagonal testbed: a fiberglass rim on an aluminum frame holding a triangulated cable net and gold reflector mesh, with weighted bags hanging from the nodes"
-              caption="the full-scale testbed: a cable net and reflector mesh suspended from a ten-sided rim" />
-          </div>
-
-          <Para>
-            The testbed holds a triangulated net of cables inside a ten-sided rim, with the reflector mesh laid over
-            it. Weights hang from each node of the net to pull the surface down into shape, a stand-in for the
-            tie-downs that would anchor it to the crater floor. Getting a floppy mesh to hold a precise curve means
-            thinking carefully about tension, how forces spread through the net, and where the surface drifts away
-            from the ideal parabola.
+            far side of the Moon. Instead of a rigid dish, a lightweight wire mesh would be suspended across the
+            crater and pulled into a parabolic shape. For a quarter, I worked part-time as an undergraduate
+            researcher in Stanford&rsquo;s Morphing Space Structures Lab, helping design, build, and test reflector
+            mesh prototypes for the project.
           </Para>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1rem", marginBottom: "3rem", maxWidth: 1000 }}>
-            <Photo src="/lunar-telescope/net-closeup.jpg"
-              alt="Close-up of the cable net from above, with numbered weighted bags at each node and colored pins marking points near the center"
-              caption="numbered weights at every node, with markers to track the surface shape" />
+            <Photo src="/lunar-telescope/testbed.jpg"
+              alt="The lab's decagonal testbed: a fiberglass rim on an aluminum frame holding a cable net and reflector mesh"
+              caption="the lab's reflector mesh testbed" />
             <Photo src="/lunar-telescope/node-prototype.jpg"
-              alt="A small 3D-printed frame with reflector mesh attached by metal clips and fasteners, on a workbench next to solder"
-              caption="a small-scale prototype for attaching the mesh to the structure" />
+              alt="A small 3D-printed frame with reflector mesh attached by metal clips, on a workbench"
+              caption="a small-scale prototype on my bench" />
           </div>
 
           <Para>
-            Alongside the big testbed, I built small-scale prototypes to work out the details, like how to attach
-            the mesh to the structure without tearing or wrinkling it. Working on something designed for the Moon
-            meant every choice had to balance weight, how it packs, and how it deploys, which made it one of the
-            most interesting design problems I&rsquo;ve worked on.
+            It was my first time working on a space structure, and I learned a lot about how much care it takes to
+            get a soft, floppy material to hold a precise shape.
           </Para>
 
         </div>
